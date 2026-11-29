@@ -1,6 +1,3 @@
-public class SecurityConfig {
-    
-}
 
 package co.edu.autonoma.cafeteriaapi.config;
 
@@ -57,6 +54,7 @@ public class SecurityConfig {
                     HttpMethod.GET,
                     "/api/estado",
                     "/api/menu",
+                    "/api/productos-menu",
                     "/api/productos-menu/**",
                     "/api/pedidos/**"
                 ).permitAll()
